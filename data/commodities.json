@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T09:00:13Z",
-  "updated_label": "28 Nov 2026 09:00 UTC",
+  "updated": "2026-11-28T13:00:13Z",
+  "updated_label": "28 Nov 2026 13:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 28 Nov 2026 \u00b7 2026 year to date",
@@ -4152,7 +4152,7 @@
           "trend": "\u2198",
           "flat_days": 0,
           "last_change": "2026-11-13",
-          "feed_age_days": 14,
+          "feed_age_days": 15,
           "stale": true,
           "stale_reason": "feed",
           "history": [
@@ -5528,7 +5528,7 @@
           "trend": "\u2192",
           "flat_days": 1,
           "last_change": "2026-11-11",
-          "feed_age_days": 14,
+          "feed_age_days": 15,
           "stale": true,
           "stale_reason": "feed",
           "history": [
