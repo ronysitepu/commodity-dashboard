@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T09:00:14Z",
-  "updated_label": "29 Nov 2026 09:00 UTC",
+  "updated": "2026-11-29T13:00:14Z",
+  "updated_label": "29 Nov 2026 13:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 29 Nov 2026 \u00b7 2026 year to date",
@@ -654,7 +654,7 @@
             135.2,
             135.2,
             135.2,
-            150.35,
+            135.2,
             149.65,
             150.4,
             150.4,
@@ -1051,7 +1051,7 @@
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
           "trend": "\u2197",
-          "flat_days": 0,
+          "flat_days": 1,
           "last_change": "2026-11-28",
           "feed_age_days": 0,
           "stale": false,
@@ -1344,7 +1344,7 @@
             106.65,
             105.69,
             106.06,
-            104.27,
+            105.92,
             105.918,
             109.86,
             109.86,
@@ -2034,7 +2034,7 @@
             3.2263,
             3.2365,
             3.2912,
-            3.61,
+            3.2421,
             3.57,
             3.6,
             3.6,
@@ -2427,11 +2427,11 @@
           "change_1d": 0.0,
           "change_1w": 4.3,
           "change_ytd": null,
-          "ytd_from": "2026-10-15",
+          "ytd_from": "2026-10-16",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
-          "flat_days": 0,
+          "flat_days": 1,
           "last_change": "2026-11-28",
           "feed_age_days": 0,
           "stale": false,
@@ -2724,7 +2724,7 @@
             null,
             null,
             null,
-            1319.25,
+            null,
             1304.79,
             1300.02,
             1300.02,
@@ -3106,7 +3106,7 @@
             "28/11",
             "29/11"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "PP",
@@ -3117,7 +3117,7 @@
           "change_1d": 0.0,
           "change_1w": 1.6,
           "change_ytd": null,
-          "ytd_from": "2026-10-15",
+          "ytd_from": "2026-10-16",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
@@ -3414,7 +3414,7 @@
             null,
             null,
             null,
-            1411.03,
+            null,
             1397.92,
             1400.15,
             1400.15,
@@ -3796,7 +3796,7 @@
             "28/11",
             "29/11"
           ],
-          "data_points": 46
+          "data_points": 45
         }
       ],
       "chart_groups": [
@@ -4164,7 +4164,7 @@
           "trend": "\u2198",
           "flat_days": 0,
           "last_change": "2026-11-13",
-          "feed_age_days": 15,
+          "feed_age_days": 16,
           "stale": true,
           "stale_reason": "feed",
           "history": [
@@ -4848,7 +4848,7 @@
           "change_1d": 0.0,
           "change_1w": -3.2,
           "change_ytd": null,
-          "ytd_from": "2026-10-15",
+          "ytd_from": "2026-10-16",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
@@ -5145,7 +5145,7 @@
             null,
             null,
             null,
-            452.5,
+            null,
             461.5,
             457.5,
             457.5,
@@ -5527,7 +5527,7 @@
             "28/11",
             "29/11"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "DAP",
@@ -5544,7 +5544,7 @@
           "trend": "\u2192",
           "flat_days": 1,
           "last_change": "2026-11-11",
-          "feed_age_days": 15,
+          "feed_age_days": 16,
           "stale": true,
           "stale_reason": "feed",
           "history": [
@@ -6228,11 +6228,11 @@
           "change_1d": 0.0,
           "change_1w": 2.8,
           "change_ytd": null,
-          "ytd_from": "2026-10-15",
+          "ytd_from": "2026-10-16",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
-          "flat_days": 0,
+          "flat_days": 1,
           "last_change": "2026-11-28",
           "feed_age_days": 0,
           "stale": false,
@@ -6525,7 +6525,7 @@
             null,
             null,
             null,
-            501.5,
+            null,
             502.4,
             512.3,
             512.3,
@@ -6907,7 +6907,7 @@
             "28/11",
             "29/11"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "Ammonia ME",
@@ -6918,11 +6918,11 @@
           "change_1d": 0.0,
           "change_1w": 3.3,
           "change_ytd": null,
-          "ytd_from": "2026-10-15",
+          "ytd_from": "2026-10-16",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
-          "flat_days": 0,
+          "flat_days": 1,
           "last_change": "2026-11-28",
           "feed_age_days": 0,
           "stale": false,
@@ -7215,7 +7215,7 @@
             null,
             null,
             null,
-            421.0,
+            null,
             421.9,
             440.5,
             440.5,
@@ -7597,7 +7597,7 @@
             "28/11",
             "29/11"
           ],
-          "data_points": 46
+          "data_points": 45
         }
       ],
       "chart_groups": [
@@ -8256,7 +8256,7 @@
             4190.6001,
             4177.2998,
             4107.8999,
-            4164.2001953125,
+            4170.1001,
             4197.2001953125,
             4181.10009765625,
             4181.10009765625,
@@ -8946,7 +8946,7 @@
             6.6985,
             6.678,
             6.6115,
-            6.553500175476074,
+            6.5115,
             6.630000114440918,
             6.531000137329102,
             6.573500156402588,
@@ -9636,7 +9636,7 @@
             1.5985,
             1.5986,
             1.6095,
-            1.57,
+            1.5615,
             1.58,
             1.56,
             1.57,
@@ -10375,7 +10375,7 @@
           "freq": "daily",
           "hist_source": "yfinance CPO=F",
           "trend": "\u2192",
-          "flat_days": 0,
+          "flat_days": 1,
           "last_change": "2026-11-28",
           "feed_age_days": 0,
           "stale": false,
@@ -10668,7 +10668,7 @@
             1145.5,
             1149.75,
             1153.5,
-            1153.5,
+            1142.25,
             1142.25,
             1147.25,
             1147.25,
