@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T17:00:13Z",
-  "updated_label": "04 Dec 2026 17:00 UTC",
+  "updated": "2026-12-04T21:00:42Z",
+  "updated_label": "04 Dec 2026 21:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 05 Dec 2026 \u00b7 2026 year to date",
@@ -1058,8 +1058,8 @@
         },
         {
           "name": "Brent",
-          "price": 91.54,
-          "raw_price": 91.54,
+          "price": 91.57,
+          "raw_price": 91.57,
           "unit": "USD/Bbl",
           "color": "#ef5350",
           "change_1d": 1.0,
@@ -1413,7 +1413,7 @@
             96.24,
             93.93,
             90.67,
-            91.54
+            91.57
           ],
           "labels": [
             "01/01",
@@ -1760,13 +1760,13 @@
         },
         {
           "name": "Coal/Gold",
-          "price": 4.14,
-          "raw_price": 4.14,
+          "price": 4.11,
+          "raw_price": 4.11,
           "unit": "\u00d7100",
           "color": "#78909c",
-          "change_1d": -3.0,
-          "change_1w": -0.5,
-          "change_ytd": 78.9,
+          "change_1d": -3.7,
+          "change_1w": -1.2,
+          "change_ytd": 77.6,
           "ytd_from": "2026-01-31",
           "freq": "mixed",
           "hist_source": "derived from Coal / Gold",
@@ -2115,7 +2115,7 @@
             4.23,
             4.15,
             4.27,
-            4.14
+            4.11
           ],
           "labels": [
             "01/01",
@@ -2462,19 +2462,19 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1316.0,
-          "raw_price": 1316.1,
+          "price": 1331.0,
+          "raw_price": 1330.65,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": 0.0,
-          "change_1w": 6.1,
+          "change_1d": 1.1,
+          "change_1w": 7.3,
           "change_ytd": null,
           "ytd_from": "2026-10-21",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-04",
+          "last_change": "2026-12-05",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -2817,7 +2817,7 @@
             1302.0,
             1332.75,
             1316.1,
-            1316.1
+            1330.65
           ],
           "labels": [
             "01/01",
@@ -3164,19 +3164,19 @@
         },
         {
           "name": "PP",
-          "price": 1408.0,
-          "raw_price": 1407.9,
+          "price": 1404.0,
+          "raw_price": 1403.55,
           "unit": "USD/T",
           "color": "#ba68c8",
-          "change_1d": 0.0,
-          "change_1w": 6.5,
+          "change_1d": -0.3,
+          "change_1w": 6.2,
           "change_ytd": null,
           "ytd_from": "2026-10-21",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-04",
+          "last_change": "2026-12-05",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -3519,7 +3519,7 @@
             1367.4,
             1394.7,
             1407.9,
-            1407.9
+            1403.55
           ],
           "labels": [
             "01/01",
@@ -8090,13 +8090,13 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3788.0,
-          "raw_price": 3788.199951171875,
+          "price": 3812.0,
+          "raw_price": 3812.300048828125,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": 3.1,
-          "change_1w": 4.1,
-          "change_ytd": -12.5,
+          "change_1d": 3.8,
+          "change_1w": 4.7,
+          "change_ytd": -11.9,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
@@ -8445,7 +8445,7 @@
             3667.39990234375,
             3780.89990234375,
             3673.39990234375,
-            3788.199951171875
+            3812.300048828125
           ],
           "labels": [
             "01/01",
@@ -8792,13 +8792,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.66,
-          "raw_price": 5.6579999923706055,
+          "price": 5.65,
+          "raw_price": 5.6539998054504395,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 1.5,
-          "change_1w": 2.6,
-          "change_ytd": 0.3,
+          "change_1d": 1.4,
+          "change_1w": 2.5,
+          "change_ytd": 0.2,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9147,7 +9147,7 @@
             5.63100004196167,
             5.636000156402588,
             5.573999881744385,
-            5.6579999923706055
+            5.6539998054504395
           ],
           "labels": [
             "01/01",
@@ -9494,19 +9494,19 @@
         },
         {
           "name": "Copper/Gold",
-          "price": 1.52,
-          "raw_price": 1.52,
+          "price": 1.48,
+          "raw_price": 1.48,
           "unit": "\u00d71000",
           "color": "#26a69a",
-          "change_1d": 0.0,
-          "change_1w": 0.0,
-          "change_ytd": 16.7,
+          "change_1d": -2.6,
+          "change_1w": -2.6,
+          "change_ytd": 13.6,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "derived from Copper / Gold",
-          "trend": "\u2192",
+          "trend": "\u2198",
           "flat_days": 0,
-          "last_change": "2026-12-04",
+          "last_change": "2026-12-05",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -9849,7 +9849,7 @@
             1.54,
             1.49,
             1.52,
-            1.52
+            1.48
           ],
           "labels": [
             "01/01",
