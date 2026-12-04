@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T09:00:14Z",
-  "updated_label": "04 Dec 2026 09:00 UTC",
+  "updated": "2026-12-04T13:00:13Z",
+  "updated_label": "04 Dec 2026 13:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 04 Dec 2026 \u00b7 2026 year to date",
@@ -364,7 +364,7 @@
           "change_ytd": 42.9,
           "ytd_from": "2026-01-31",
           "freq": "monthly",
-          "hist_source": "World Bank Pink Sheet (Updated on November 03, 2026)",
+          "hist_source": "World Bank Pink Sheet (Updated on December 02, 2026)",
           "trend": "\u2197",
           "flat_days": 0,
           "last_change": "2026-12-03",
@@ -1055,13 +1055,13 @@
         },
         {
           "name": "Brent",
-          "price": 91.46,
-          "raw_price": 91.46,
+          "price": 90.67,
+          "raw_price": 90.67,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": -2.6,
-          "change_1w": -5.3,
-          "change_ytd": 50.6,
+          "change_1d": -3.5,
+          "change_1w": -6.1,
+          "change_ytd": 49.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1409,7 +1409,7 @@
             92.27,
             96.24,
             93.93,
-            91.46
+            90.67
           ],
           "labels": [
             "01/01",
@@ -1755,13 +1755,13 @@
         },
         {
           "name": "Coal/Gold",
-          "price": 4.29,
-          "raw_price": 4.29,
+          "price": 4.27,
+          "raw_price": 4.27,
           "unit": "\u00d7100",
           "color": "#78909c",
-          "change_1d": 3.4,
-          "change_1w": 4.6,
-          "change_ytd": 85.4,
+          "change_1d": 2.9,
+          "change_1w": 4.1,
+          "change_ytd": 84.5,
           "ytd_from": "2026-01-31",
           "freq": "mixed",
           "hist_source": "derived from Coal / Gold",
@@ -2109,7 +2109,7 @@
             4.19,
             4.23,
             4.15,
-            4.29
+            4.27
           ],
           "labels": [
             "01/01",
@@ -4224,7 +4224,7 @@
           "trend": "\u2192",
           "flat_days": 0,
           "last_change": "2026-11-13",
-          "feed_age_days": 20,
+          "feed_age_days": 21,
           "stale": true,
           "stale_reason": "feed",
           "history": [
@@ -5620,11 +5620,11 @@
           "change_ytd": 27.6,
           "ytd_from": "2026-01-31",
           "freq": "monthly",
-          "hist_source": "World Bank Pink Sheet (Updated on November 03, 2026)",
+          "hist_source": "World Bank Pink Sheet (Updated on December 02, 2026)",
           "trend": "\u2192",
           "flat_days": 1,
           "last_change": "2026-11-11",
-          "feed_age_days": 20,
+          "feed_age_days": 21,
           "stale": true,
           "stale_reason": "feed",
           "history": [
@@ -8067,13 +8067,13 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3660.0,
-          "raw_price": 3660.0,
+          "price": 3673.0,
+          "raw_price": 3673.39990234375,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": -3.2,
-          "change_1w": -0.9,
-          "change_ytd": -15.5,
+          "change_1d": -2.8,
+          "change_1w": -0.6,
+          "change_ytd": -15.2,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
@@ -8421,7 +8421,7 @@
             3691.199951171875,
             3667.39990234375,
             3780.89990234375,
-            3660.0
+            3673.39990234375
           ],
           "labels": [
             "01/01",
@@ -8767,13 +8767,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.55,
-          "raw_price": 5.55049991607666,
+          "price": 5.57,
+          "raw_price": 5.573999881744385,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": -1.5,
-          "change_1w": -1.5,
-          "change_ytd": -1.6,
+          "change_1d": -1.1,
+          "change_1w": -1.1,
+          "change_ytd": -1.2,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9121,7 +9121,7 @@
             5.61899995803833,
             5.63100004196167,
             5.636000156402588,
-            5.55049991607666
+            5.573999881744385
           ],
           "labels": [
             "01/01",
