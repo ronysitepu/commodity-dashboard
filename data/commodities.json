@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T17:00:43Z",
-  "updated_label": "05 Dec 2026 17:00 UTC",
+  "updated": "2026-12-05T21:00:43Z",
+  "updated_label": "05 Dec 2026 21:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 06 Dec 2026 \u00b7 2026 year to date",
@@ -1061,19 +1061,19 @@
         },
         {
           "name": "Brent",
-          "price": 91.44,
-          "raw_price": 91.44,
+          "price": 91.63,
+          "raw_price": 91.63,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 0.0,
-          "change_1w": -2.7,
-          "change_ytd": 50.5,
+          "change_1d": 0.2,
+          "change_1w": -2.5,
+          "change_ytd": 50.8,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
           "trend": "\u2192",
           "flat_days": 0,
-          "last_change": "2026-12-05",
+          "last_change": "2026-12-06",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -1417,7 +1417,7 @@
             93.93,
             90.67,
             91.44,
-            91.44
+            91.63
           ],
           "labels": [
             "01/01",
