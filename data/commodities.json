@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T21:00:42Z",
-  "updated_label": "04 Dec 2026 21:00 UTC",
+  "updated": "2026-12-05T01:00:43Z",
+  "updated_label": "05 Dec 2026 01:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 05 Dec 2026 \u00b7 2026 year to date",
@@ -1058,13 +1058,13 @@
         },
         {
           "name": "Brent",
-          "price": 91.57,
-          "raw_price": 91.57,
+          "price": 91.44,
+          "raw_price": 91.44,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 1.0,
-          "change_1w": -2.6,
-          "change_ytd": 50.7,
+          "change_1d": 0.8,
+          "change_1w": -2.7,
+          "change_ytd": 50.5,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1413,7 +1413,7 @@
             96.24,
             93.93,
             90.67,
-            91.57
+            91.44
           ],
           "labels": [
             "01/01",
@@ -8090,13 +8090,13 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3812.0,
-          "raw_price": 3812.300048828125,
+          "price": 3820.0,
+          "raw_price": 3820.10009765625,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": 3.8,
-          "change_1w": 4.7,
-          "change_ytd": -11.9,
+          "change_1d": 4.0,
+          "change_1w": 5.0,
+          "change_ytd": -11.8,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
@@ -8445,7 +8445,7 @@
             3667.39990234375,
             3780.89990234375,
             3673.39990234375,
-            3812.300048828125
+            3820.10009765625
           ],
           "labels": [
             "01/01",
@@ -8792,13 +8792,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.65,
-          "raw_price": 5.6539998054504395,
+          "price": 5.68,
+          "raw_price": 5.676499843597412,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 1.4,
-          "change_1w": 2.5,
-          "change_ytd": 0.2,
+          "change_1d": 1.8,
+          "change_1w": 2.9,
+          "change_ytd": 0.6,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9147,7 +9147,7 @@
             5.63100004196167,
             5.636000156402588,
             5.573999881744385,
-            5.6539998054504395
+            5.676499843597412
           ],
           "labels": [
             "01/01",
