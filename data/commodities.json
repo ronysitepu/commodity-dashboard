@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T01:00:44Z",
-  "updated_label": "06 Dec 2026 01:00 UTC",
+  "updated": "2026-12-06T05:00:45Z",
+  "updated_label": "06 Dec 2026 05:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 06 Dec 2026 \u00b7 2026 year to date",
@@ -8817,19 +8817,19 @@
         },
         {
           "name": "Copper",
-          "price": 5.58,
-          "raw_price": 5.578000068664551,
+          "price": 5.66,
+          "raw_price": 5.6554999351501465,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 0.0,
-          "change_1w": -0.4,
-          "change_ytd": -1.1,
+          "change_1d": 1.4,
+          "change_1w": 1.0,
+          "change_ytd": 0.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
           "trend": "\u2192",
           "flat_days": 0,
-          "last_change": "2026-12-05",
+          "last_change": "2026-12-06",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -9173,7 +9173,7 @@
             5.636000156402588,
             5.573999881744385,
             5.578000068664551,
-            5.578000068664551
+            5.6554999351501465
           ],
           "labels": [
             "01/01",
@@ -9521,19 +9521,19 @@
         },
         {
           "name": "Copper/Gold",
-          "price": 1.47,
-          "raw_price": 1.47,
+          "price": 1.49,
+          "raw_price": 1.49,
           "unit": "\u00d71000",
           "color": "#26a69a",
-          "change_1d": 0.0,
-          "change_1w": -3.9,
-          "change_ytd": 12.8,
+          "change_1d": 1.4,
+          "change_1w": -2.6,
+          "change_ytd": 14.4,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "derived from Copper / Gold",
           "trend": "\u2198",
           "flat_days": 0,
-          "last_change": "2026-12-05",
+          "last_change": "2026-12-06",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -9877,7 +9877,7 @@
             1.49,
             1.52,
             1.47,
-            1.47
+            1.49
           ],
           "labels": [
             "01/01",
