@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T09:00:44Z",
-  "updated_label": "11 Dec 2026 09:00 UTC",
+  "updated": "2026-12-11T13:00:45Z",
+  "updated_label": "11 Dec 2026 13:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 11 Dec 2026 \u00b7 2026 year to date",
@@ -678,7 +678,7 @@
             147.1,
             147.1,
             147.1,
-            149.75,
+            147.1,
             150.0,
             150.7,
             150.35,
@@ -1076,13 +1076,13 @@
         },
         {
           "name": "Brent",
-          "price": 86.55,
-          "raw_price": 86.55,
+          "price": 85.48,
+          "raw_price": 85.48,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": -4.1,
-          "change_1w": -4.5,
-          "change_ytd": 42.5,
+          "change_1d": -5.2,
+          "change_1w": -5.7,
+          "change_ytd": 40.7,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1392,7 +1392,7 @@
             116.72,
             116.72,
             115.81,
-            114.945,
+            113.88,
             115.219,
             114.164,
             113.049,
@@ -1437,7 +1437,7 @@
             90.67,
             90.88,
             90.21,
-            86.55
+            85.48
           ],
           "labels": [
             "01/01",
@@ -2106,7 +2106,7 @@
             3.6703,
             3.6703,
             3.6425,
-            3.71,
+            3.6102,
             3.69,
             3.74,
             3.79,
@@ -2504,14 +2504,14 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1301.0,
-          "raw_price": 1301.1,
+          "price": 1309.0,
+          "raw_price": 1308.6,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": -0.1,
-          "change_1w": -1.1,
+          "change_1d": 0.5,
+          "change_1w": -0.6,
           "change_ytd": null,
-          "ytd_from": "2026-10-27",
+          "ytd_from": "2026-10-28",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
@@ -2820,7 +2820,7 @@
             null,
             null,
             null,
-            1372.65,
+            null,
             1381.95,
             1402.8,
             1424.1,
@@ -2865,7 +2865,7 @@
             1314.3,
             1309.5,
             1302.3,
-            1301.1
+            1308.6
           ],
           "labels": [
             "01/01",
@@ -3214,7 +3214,7 @@
             "10/12",
             "11/12"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "PP",
@@ -3225,7 +3225,7 @@
           "change_1d": 0.8,
           "change_1w": -1.3,
           "change_ytd": null,
-          "ytd_from": "2026-10-27",
+          "ytd_from": "2026-10-28",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
@@ -3534,7 +3534,7 @@
             null,
             null,
             null,
-            1508.1,
+            null,
             1527.15,
             1558.2,
             1544.85,
@@ -3928,7 +3928,7 @@
             "10/12",
             "11/12"
           ],
-          "data_points": 46
+          "data_points": 45
         }
       ],
       "chart_groups": [
@@ -4611,7 +4611,7 @@
             31.42,
             31.42,
             32.195,
-            32.2,
+            31.735,
             31.74,
             32.36,
             32.04,
@@ -5016,7 +5016,7 @@
           "change_1d": 0.8,
           "change_1w": 0.0,
           "change_ytd": null,
-          "ytd_from": "2026-10-27",
+          "ytd_from": "2026-10-28",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2192",
@@ -5325,7 +5325,7 @@
             null,
             null,
             null,
-            447.5,
+            null,
             446.5,
             446.5,
             446.5,
@@ -5719,7 +5719,7 @@
             "10/12",
             "11/12"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "DAP",
@@ -6039,7 +6039,7 @@
             800.6,
             800.6,
             800.6,
-            802.5,
+            800.6,
             802.5,
             802.5,
             790.0,
@@ -6444,7 +6444,7 @@
           "change_1d": -0.0,
           "change_1w": -0.3,
           "change_ytd": null,
-          "ytd_from": "2026-10-27",
+          "ytd_from": "2026-10-28",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2192",
@@ -6753,7 +6753,7 @@
             null,
             null,
             null,
-            519.4,
+            null,
             518.7,
             519.0,
             536.3,
@@ -7147,7 +7147,7 @@
             "10/12",
             "11/12"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "Ammonia ME",
@@ -7158,7 +7158,7 @@
           "change_1d": -0.0,
           "change_1w": 0.6,
           "change_ytd": null,
-          "ytd_from": "2026-10-27",
+          "ytd_from": "2026-10-28",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2192",
@@ -7467,7 +7467,7 @@
             null,
             null,
             null,
-            452.8,
+            null,
             452.4,
             453.3,
             480.1,
@@ -7861,7 +7861,7 @@
             "10/12",
             "11/12"
           ],
-          "data_points": 46
+          "data_points": 45
         }
       ],
       "chart_groups": [
@@ -8228,13 +8228,13 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3737.0,
-          "raw_price": 3737.0,
+          "price": 3745.0,
+          "raw_price": 3744.699951171875,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": -1.6,
-          "change_1w": 1.7,
-          "change_ytd": -13.7,
+          "change_1d": -1.4,
+          "change_1w": 1.9,
+          "change_ytd": -13.5,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
@@ -8544,7 +8544,7 @@
             4007.8999,
             4007.8999,
             4038.3999,
-            4037.699951171875,
+            4074.6001,
             4066.199951171875,
             4033.5,
             3966.10009765625,
@@ -8589,7 +8589,7 @@
             3792.300048828125,
             3801.60009765625,
             3799.39990234375,
-            3737.0
+            3744.699951171875
           ],
           "labels": [
             "01/01",
@@ -8942,13 +8942,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.5,
-          "raw_price": 5.502999782562256,
+          "price": 5.52,
+          "raw_price": 5.519999980926514,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": -2.4,
-          "change_1w": -1.3,
-          "change_ytd": -2.4,
+          "change_1d": -2.1,
+          "change_1w": -1.0,
+          "change_ytd": -2.1,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9258,7 +9258,7 @@
             6.476,
             6.476,
             6.508,
-            6.60699987411499,
+            6.622,
             6.665500164031982,
             6.585999965667725,
             6.523499965667725,
@@ -9303,7 +9303,7 @@
             5.590000152587891,
             5.628499984741211,
             5.63700008392334,
-            5.502999782562256
+            5.519999980926514
           ],
           "labels": [
             "01/01",
@@ -9972,7 +9972,7 @@
             1.6158,
             1.6158,
             1.6115,
-            1.64,
+            1.6252,
             1.64,
             1.63,
             1.64,
@@ -11040,7 +11040,7 @@
             1151.5,
             1151.5,
             1149.75,
-            1149.75,
+            1145.75,
             1145.75,
             1145.5,
             1144.25,
