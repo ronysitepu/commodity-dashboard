@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T05:00:56Z",
-  "updated_label": "12 Dec 2026 05:00 UTC",
+  "updated": "2026-12-12T09:00:56Z",
+  "updated_label": "12 Dec 2026 09:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 12 Dec 2026 \u00b7 2026 year to date",
@@ -1795,19 +1795,19 @@
         },
         {
           "name": "Coal/Gold",
-          "price": 4.26,
-          "raw_price": 4.26,
+          "price": 4.27,
+          "raw_price": 4.27,
           "unit": "\u00d7100",
           "color": "#78909c",
-          "change_1d": -0.2,
-          "change_1w": 2.7,
-          "change_ytd": 84.1,
+          "change_1d": 0.0,
+          "change_1w": 2.9,
+          "change_ytd": 84.5,
           "ytd_from": "2026-01-31",
           "freq": "mixed",
           "hist_source": "derived from Coal / Gold",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-12",
+          "last_change": "2026-12-11",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -2157,7 +2157,7 @@
             4.16,
             4.18,
             4.27,
-            4.26
+            4.27
           ],
           "labels": [
             "01/01",
