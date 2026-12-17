@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T05:00:57Z",
-  "updated_label": "17 Dec 2026 05:00 UTC",
+  "updated": "2026-12-17T09:00:56Z",
+  "updated_label": "17 Dec 2026 09:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 17 Dec 2026 \u00b7 2026 year to date",
@@ -1094,13 +1094,13 @@
         },
         {
           "name": "Brent",
-          "price": 88.03,
-          "raw_price": 88.03,
+          "price": 87.72,
+          "raw_price": 87.72,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 3.7,
-          "change_1w": -2.4,
-          "change_ytd": 44.9,
+          "change_1d": 3.3,
+          "change_1w": -2.8,
+          "change_ytd": 44.4,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1461,7 +1461,7 @@
             85.34,
             84.16,
             84.88,
-            88.03
+            87.72
           ],
           "labels": [
             "01/01",
@@ -5093,19 +5093,19 @@
         },
         {
           "name": "Urea",
-          "price": 389.0,
-          "raw_price": 389.0,
+          "price": 390.0,
+          "raw_price": 390.0,
           "unit": "USD/T",
           "color": "#66bb6a",
-          "change_1d": 0.0,
-          "change_1w": -2.0,
+          "change_1d": 0.3,
+          "change_1w": -1.8,
           "change_ytd": null,
           "ytd_from": "2026-11-02",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
           "flat_days": 0,
-          "last_change": "2026-12-16",
+          "last_change": "2026-12-17",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -5460,7 +5460,7 @@
             398.5,
             397.5,
             389.0,
-            389.0
+            390.0
           ],
           "labels": [
             "01/01",
@@ -8366,11 +8366,11 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3699.0,
-          "raw_price": 3698.60009765625,
+          "price": 3695.0,
+          "raw_price": 3695.39990234375,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": 0.5,
+          "change_1d": 0.4,
           "change_1w": -2.7,
           "change_ytd": -14.6,
           "ytd_from": "2026-01-02",
@@ -8733,7 +8733,7 @@
             3736.800048828125,
             3730.699951171875,
             3681.60009765625,
-            3698.60009765625
+            3695.39990234375
           ],
           "labels": [
             "01/01",
@@ -9092,13 +9092,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.42,
-          "raw_price": 5.416999816894531,
+          "price": 5.45,
+          "raw_price": 5.452499866485596,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 1.4,
-          "change_1w": -3.9,
-          "change_ytd": -4.0,
+          "change_1d": 2.0,
+          "change_1w": -3.3,
+          "change_ytd": -3.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9459,7 +9459,7 @@
             5.390999794006348,
             5.296000003814697,
             5.3429999351501465,
-            5.416999816894531
+            5.452499866485596
           ],
           "labels": [
             "01/01",
@@ -9818,13 +9818,13 @@
         },
         {
           "name": "Copper/Gold",
-          "price": 1.46,
-          "raw_price": 1.46,
+          "price": 1.48,
+          "raw_price": 1.48,
           "unit": "\u00d71000",
           "color": "#26a69a",
-          "change_1d": 0.7,
-          "change_1w": -1.4,
-          "change_ytd": 12.1,
+          "change_1d": 2.1,
+          "change_1w": 0.0,
+          "change_ytd": 13.6,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "derived from Copper / Gold",
@@ -10185,7 +10185,7 @@
             1.44,
             1.42,
             1.45,
-            1.46
+            1.48
           ],
           "labels": [
             "01/01",
