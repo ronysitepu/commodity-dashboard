@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T17:00:28Z",
-  "updated_label": "19 Dec 2026 17:00 UTC",
+  "updated": "2026-12-19T21:00:27Z",
+  "updated_label": "19 Dec 2026 21:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 20 Dec 2026 \u00b7 2026 year to date",
@@ -1103,19 +1103,19 @@
         },
         {
           "name": "Brent",
-          "price": 90.48,
-          "raw_price": 90.48,
+          "price": 90.02,
+          "raw_price": 90.02,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 0.0,
-          "change_1w": 6.7,
-          "change_ytd": 48.9,
+          "change_1d": -0.5,
+          "change_1w": 6.2,
+          "change_ytd": 48.2,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-19",
+          "last_change": "2026-12-20",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -1473,7 +1473,7 @@
             88.56,
             89.17,
             90.48,
-            90.48
+            90.02
           ],
           "labels": [
             "01/01",
@@ -2567,19 +2567,19 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1312.0,
-          "raw_price": 1312.09,
+          "price": 1348.0,
+          "raw_price": 1348.15,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": 0.0,
-          "change_1w": 0.9,
+          "change_1d": 2.7,
+          "change_1w": 3.7,
           "change_ytd": null,
           "ytd_from": "2026-11-05",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2197",
-          "flat_days": 1,
-          "last_change": "2026-12-18",
+          "flat_days": 0,
+          "last_change": "2026-12-20",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -2937,7 +2937,7 @@
             1272.46,
             1312.09,
             1312.09,
-            1312.09
+            1348.15
           ],
           "labels": [
             "01/01",
