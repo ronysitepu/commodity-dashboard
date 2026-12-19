@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T01:00:36Z",
-  "updated_label": "19 Dec 2026 01:00 UTC",
+  "updated": "2026-12-19T05:00:29Z",
+  "updated_label": "19 Dec 2026 05:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 19 Dec 2026 \u00b7 2026 year to date",
@@ -1830,19 +1830,19 @@
         },
         {
           "name": "Coal/Gold",
-          "price": 4.38,
-          "raw_price": 4.38,
+          "price": 4.37,
+          "raw_price": 4.37,
           "unit": "\u00d7100",
           "color": "#78909c",
-          "change_1d": 0.2,
-          "change_1w": 2.6,
-          "change_ytd": 89.3,
+          "change_1d": 0.0,
+          "change_1w": 2.3,
+          "change_ytd": 88.9,
           "ytd_from": "2026-01-31",
           "freq": "mixed",
           "hist_source": "derived from Coal / Gold",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-19",
+          "last_change": "2026-12-18",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -2199,7 +2199,7 @@
             4.36,
             4.31,
             4.37,
-            4.38
+            4.37
           ],
           "labels": [
             "01/01",
@@ -8412,11 +8412,11 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3675.0,
-          "raw_price": 3675.10009765625,
+          "price": 3678.0,
+          "raw_price": 3677.89990234375,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": -0.0,
+          "change_1d": 0.1,
           "change_1w": -1.8,
           "change_ytd": -15.1,
           "ytd_from": "2026-01-02",
@@ -8781,7 +8781,7 @@
             3681.60009765625,
             3703.300048828125,
             3675.89990234375,
-            3675.10009765625
+            3677.89990234375
           ],
           "labels": [
             "01/01",
@@ -9142,13 +9142,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.47,
-          "raw_price": 5.4664998054504395,
+          "price": 5.38,
+          "raw_price": 5.382999897003174,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 0.3,
-          "change_1w": 1.4,
-          "change_ytd": -3.1,
+          "change_1d": -1.2,
+          "change_1w": -0.1,
+          "change_ytd": -4.6,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9511,7 +9511,7 @@
             5.3429999351501465,
             5.456999778747559,
             5.447500228881836,
-            5.4664998054504395
+            5.382999897003174
           ],
           "labels": [
             "01/01",
@@ -9872,13 +9872,13 @@
         },
         {
           "name": "Copper/Gold",
-          "price": 1.49,
-          "raw_price": 1.49,
+          "price": 1.46,
+          "raw_price": 1.46,
           "unit": "\u00d71000",
           "color": "#26a69a",
-          "change_1d": 0.7,
-          "change_1w": 3.5,
-          "change_ytd": 14.4,
+          "change_1d": -1.4,
+          "change_1w": 1.4,
+          "change_ytd": 12.1,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "derived from Copper / Gold",
@@ -10241,7 +10241,7 @@
             1.45,
             1.47,
             1.48,
-            1.49
+            1.46
           ],
           "labels": [
             "01/01",
@@ -10964,19 +10964,19 @@
       "commodities": [
         {
           "name": "CPO",
-          "price": 1061.0,
-          "raw_price": 1060.75,
+          "price": 1056.0,
+          "raw_price": 1056.5,
           "unit": "USD/T",
           "color": "#8d6e63",
-          "change_1d": 0.0,
-          "change_1w": 2.8,
-          "change_ytd": 7.7,
+          "change_1d": -0.4,
+          "change_1w": 2.3,
+          "change_ytd": 7.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance CPO=F",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-18",
+          "last_change": "2026-12-19",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -11333,7 +11333,7 @@
             1036.5,
             1045.0,
             1060.75,
-            1060.75
+            1056.5
           ],
           "labels": [
             "01/01",
