@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T01:00:28Z",
-  "updated_label": "20 Dec 2026 01:00 UTC",
+  "updated": "2026-12-20T05:00:28Z",
+  "updated_label": "20 Dec 2026 05:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 20 Dec 2026 \u00b7 2026 year to date",
@@ -9167,19 +9167,19 @@
         },
         {
           "name": "Copper",
-          "price": 5.38,
-          "raw_price": 5.382999897003174,
+          "price": 5.45,
+          "raw_price": 5.449999809265137,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 0.0,
-          "change_1w": -1.5,
-          "change_ytd": -4.6,
+          "change_1d": 1.2,
+          "change_1w": -0.3,
+          "change_ytd": -3.4,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
-          "trend": "\u2192",
+          "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-19",
+          "last_change": "2026-12-20",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -9537,7 +9537,7 @@
             5.456999778747559,
             5.447500228881836,
             5.382999897003174,
-            5.382999897003174
+            5.449999809265137
           ],
           "labels": [
             "01/01",
