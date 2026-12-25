@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T01:00:28Z",
-  "updated_label": "25 Dec 2026 01:00 UTC",
+  "updated": "2026-12-25T05:00:31Z",
+  "updated_label": "25 Dec 2026 05:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 25 Dec 2026 \u00b7 2026 year to date",
@@ -1118,13 +1118,13 @@
         },
         {
           "name": "Brent",
-          "price": 90.52,
-          "raw_price": 90.52,
+          "price": 90.8,
+          "raw_price": 90.8,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 0.3,
-          "change_1w": 1.5,
-          "change_ytd": 49.0,
+          "change_1d": 0.6,
+          "change_1w": 1.8,
+          "change_ytd": 49.5,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1493,7 +1493,7 @@
             92.29,
             91.26,
             90.26,
-            90.52
+            90.8
           ],
           "labels": [
             "01/01",
@@ -9292,13 +9292,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.51,
-          "raw_price": 5.513500213623047,
+          "price": 5.45,
+          "raw_price": 5.454999923706055,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 0.2,
-          "change_1w": 1.2,
-          "change_ytd": -2.2,
+          "change_1d": -0.9,
+          "change_1w": 0.1,
+          "change_ytd": -3.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9667,7 +9667,7 @@
             5.427499771118164,
             5.451499938964844,
             5.504000186920166,
-            5.513500213623047
+            5.454999923706055
           ],
           "labels": [
             "01/01",
@@ -10034,19 +10034,19 @@
         },
         {
           "name": "Copper/Gold",
-          "price": 1.51,
-          "raw_price": 1.51,
+          "price": 1.5,
+          "raw_price": 1.5,
           "unit": "\u00d71000",
           "color": "#26a69a",
-          "change_1d": 0.0,
-          "change_1w": 2.0,
-          "change_ytd": 15.9,
+          "change_1d": -0.7,
+          "change_1w": 1.4,
+          "change_ytd": 15.1,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "derived from Copper / Gold",
           "trend": "\u2197",
-          "flat_days": 2,
-          "last_change": "2026-12-22",
+          "flat_days": 0,
+          "last_change": "2026-12-25",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -10409,7 +10409,7 @@
             1.51,
             1.51,
             1.51,
-            1.51
+            1.5
           ],
           "labels": [
             "01/01",
@@ -11144,19 +11144,19 @@
       "commodities": [
         {
           "name": "CPO",
-          "price": 1068.0,
-          "raw_price": 1067.5,
+          "price": 1072.0,
+          "raw_price": 1071.5,
           "unit": "USD/T",
           "color": "#8d6e63",
-          "change_1d": 0.0,
-          "change_1w": 0.6,
-          "change_ytd": 8.4,
+          "change_1d": 0.4,
+          "change_1w": 1.0,
+          "change_ytd": 8.8,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance CPO=F",
           "trend": "\u2197",
           "flat_days": 0,
-          "last_change": "2026-12-24",
+          "last_change": "2026-12-25",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -11519,7 +11519,7 @@
             1065.5,
             1070.0,
             1067.5,
-            1067.5
+            1071.5
           ],
           "labels": [
             "01/01",
