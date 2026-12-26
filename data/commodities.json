@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:00:38Z",
-  "updated_label": "26 Dec 2026 17:00 UTC",
+  "updated": "2026-12-26T21:00:36Z",
+  "updated_label": "26 Dec 2026 21:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 27 Dec 2026 \u00b7 2026 year to date",
@@ -2616,19 +2616,19 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1231.0,
-          "raw_price": 1230.6,
+          "price": 1234.0,
+          "raw_price": 1234.2,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": 0.0,
-          "change_1w": -8.7,
+          "change_1d": 0.3,
+          "change_1w": -8.5,
           "change_ytd": null,
           "ytd_from": "2026-11-12",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
-          "flat_days": 1,
-          "last_change": "2026-12-25",
+          "flat_days": 0,
+          "last_change": "2026-12-27",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -2993,7 +2993,7 @@
             1234.61,
             1230.6,
             1230.6,
-            1230.6
+            1234.2
           ],
           "labels": [
             "01/01",
