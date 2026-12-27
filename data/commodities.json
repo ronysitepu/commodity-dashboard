@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T05:00:39Z",
-  "updated_label": "27 Dec 2026 05:00 UTC",
+  "updated": "2026-12-27T09:00:39Z",
+  "updated_label": "27 Dec 2026 09:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 27 Dec 2026 \u00b7 2026 year to date",
@@ -8596,19 +8596,19 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3647.0,
-          "raw_price": 3646.699951171875,
+          "price": 3652.0,
+          "raw_price": 3651.5,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": 0.0,
-          "change_1w": -0.8,
-          "change_ytd": -15.8,
+          "change_1d": 0.1,
+          "change_1w": -0.7,
+          "change_ytd": -15.7,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
           "trend": "\u2192",
-          "flat_days": 1,
-          "last_change": "2026-12-25",
+          "flat_days": 0,
+          "last_change": "2026-12-27",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -8973,7 +8973,7 @@
             3652.199951171875,
             3646.699951171875,
             3646.699951171875,
-            3646.699951171875
+            3651.5
           ],
           "labels": [
             "01/01",
@@ -9343,12 +9343,12 @@
         {
           "name": "Copper",
           "price": 5.51,
-          "raw_price": 5.513500213623047,
+          "raw_price": 5.512499809265137,
           "unit": "USD/lb",
           "color": "#ff7043",
           "change_1d": 1.1,
-          "change_1w": 1.2,
-          "change_ytd": -2.2,
+          "change_1w": 1.1,
+          "change_ytd": -2.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9719,7 +9719,7 @@
             5.504000186920166,
             5.454999923706055,
             5.454999923706055,
-            5.513500213623047
+            5.512499809265137
           ],
           "labels": [
             "01/01",
