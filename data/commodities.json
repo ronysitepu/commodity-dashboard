@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T21:00:37Z",
-  "updated_label": "28 Dec 2026 21:00 UTC",
+  "updated": "2026-12-29T01:00:39Z",
+  "updated_label": "29 Dec 2026 01:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 29 Dec 2026 \u00b7 2026 year to date",
@@ -380,19 +380,19 @@
       "commodities": [
         {
           "name": "Coal",
-          "price": 157.25,
-          "raw_price": 157.25,
+          "price": 158.35,
+          "raw_price": 158.35,
           "unit": "USD/T",
           "color": "#ff6b6b",
-          "change_1d": 0.0,
-          "change_1w": -2.1,
-          "change_ytd": 43.2,
+          "change_1d": 0.7,
+          "change_1w": -1.5,
+          "change_ytd": 44.2,
           "ytd_from": "2026-01-31",
           "freq": "monthly",
           "hist_source": "World Bank Pink Sheet (Updated on December 02, 2026)",
-          "trend": "\u2198",
-          "flat_days": 3,
-          "last_change": "2026-12-25",
+          "trend": "\u2192",
+          "flat_days": 0,
+          "last_change": "2026-12-29",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -759,7 +759,7 @@
             157.25,
             157.25,
             157.25,
-            157.25
+            158.35
           ],
           "labels": [
             "01/01",
@@ -1130,13 +1130,13 @@
         },
         {
           "name": "Brent",
-          "price": 90.43,
-          "raw_price": 90.43,
+          "price": 90.1,
+          "raw_price": 90.1,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": -0.1,
-          "change_1w": -2.0,
-          "change_ytd": 48.9,
+          "change_1d": -0.5,
+          "change_1w": -2.4,
+          "change_ytd": 48.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1509,7 +1509,7 @@
             90.8,
             90.8,
             90.55,
-            90.43
+            90.1
           ],
           "labels": [
             "01/01",
@@ -1880,19 +1880,19 @@
         },
         {
           "name": "Coal/Gold",
-          "price": 4.36,
-          "raw_price": 4.36,
+          "price": 4.38,
+          "raw_price": 4.38,
           "unit": "\u00d7100",
           "color": "#78909c",
-          "change_1d": 0.0,
-          "change_1w": -2.5,
-          "change_ytd": 88.4,
+          "change_1d": 0.5,
+          "change_1w": -2.0,
+          "change_ytd": 89.3,
           "ytd_from": "2026-01-31",
           "freq": "mixed",
           "hist_source": "derived from Coal / Gold",
           "trend": "\u2192",
           "flat_days": 0,
-          "last_change": "2026-12-28",
+          "last_change": "2026-12-29",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -2259,7 +2259,7 @@
             4.31,
             4.31,
             4.36,
-            4.36
+            4.38
           ],
           "labels": [
             "01/01",
@@ -2630,17 +2630,17 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1241.0,
-          "raw_price": 1240.65,
+          "price": 1232.0,
+          "raw_price": 1232.38,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": 0.5,
-          "change_1w": -6.2,
+          "change_1d": -0.1,
+          "change_1w": -6.9,
           "change_ytd": null,
           "ytd_from": "2026-11-20",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
-          "trend": "\u2197",
+          "trend": "\u2192",
           "flat_days": 0,
           "last_change": "2026-12-29",
           "feed_age_days": 0,
@@ -3009,7 +3009,7 @@
             1230.6,
             1225.97,
             1234.2,
-            1240.65
+            1232.38
           ],
           "labels": [
             "01/01",
@@ -3380,12 +3380,12 @@
         },
         {
           "name": "PP",
-          "price": 1304.0,
-          "raw_price": 1304.1,
+          "price": 1295.0,
+          "raw_price": 1295.41,
           "unit": "USD/T",
           "color": "#ba68c8",
-          "change_1d": 1.5,
-          "change_1w": -7.5,
+          "change_1d": 0.9,
+          "change_1w": -8.1,
           "change_ytd": null,
           "ytd_from": "2026-11-14",
           "freq": "daily",
@@ -3759,7 +3759,7 @@
             1293.0,
             1284.38,
             1284.38,
-            1304.1
+            1295.41
           ],
           "labels": [
             "01/01",
@@ -8642,13 +8642,13 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3606.0,
-          "raw_price": 3606.199951171875,
+          "price": 3619.0,
+          "raw_price": 3618.60009765625,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": 0.0,
-          "change_1w": 0.3,
-          "change_ytd": -16.7,
+          "change_1d": 0.4,
+          "change_1w": 0.6,
+          "change_ytd": -16.4,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
@@ -9021,7 +9021,7 @@
             3646.699951171875,
             3651.5,
             3605.5,
-            3606.199951171875
+            3618.60009765625
           ],
           "labels": [
             "01/01",
@@ -9392,13 +9392,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.48,
-          "raw_price": 5.481500148773193,
+          "price": 5.49,
+          "raw_price": 5.486499786376953,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": 0.1,
-          "change_1w": 1.0,
-          "change_ytd": -2.8,
+          "change_1d": 0.2,
+          "change_1w": 1.1,
+          "change_ytd": -2.7,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9771,7 +9771,7 @@
             5.454999923706055,
             5.512499809265137,
             5.474999904632568,
-            5.481500148773193
+            5.486499786376953
           ],
           "labels": [
             "01/01",
