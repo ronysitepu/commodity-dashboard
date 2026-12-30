@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T01:00:39Z",
-  "updated_label": "30 Dec 2026 01:00 UTC",
+  "updated": "2026-12-30T05:00:39Z",
+  "updated_label": "30 Dec 2026 05:00 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 30 Dec 2026 \u00b7 2026 year to date",
@@ -1133,13 +1133,13 @@
         },
         {
           "name": "Brent",
-          "price": 86.9,
-          "raw_price": 86.9,
+          "price": 86.11,
+          "raw_price": 86.11,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": -3.5,
-          "change_1w": -4.8,
-          "change_ytd": 43.0,
+          "change_1d": -4.3,
+          "change_1w": -5.6,
+          "change_ytd": 41.7,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1513,7 +1513,7 @@
             90.8,
             90.55,
             90.01,
-            86.9
+            86.11
           ],
           "labels": [
             "01/01",
@@ -1885,13 +1885,13 @@
         },
         {
           "name": "Coal/Gold",
-          "price": 4.45,
-          "raw_price": 4.45,
+          "price": 4.44,
+          "raw_price": 4.44,
           "unit": "\u00d7100",
           "color": "#78909c",
-          "change_1d": 1.1,
-          "change_1w": 0.2,
-          "change_ytd": 92.3,
+          "change_1d": 0.9,
+          "change_1w": 0.0,
+          "change_ytd": 91.9,
           "ytd_from": "2026-01-31",
           "freq": "mixed",
           "hist_source": "derived from Coal / Gold",
@@ -2265,7 +2265,7 @@
             4.31,
             4.36,
             4.4,
-            4.45
+            4.44
           ],
           "labels": [
             "01/01",
@@ -8665,13 +8665,13 @@
       "commodities": [
         {
           "name": "Gold",
-          "price": 3559.0,
-          "raw_price": 3559.0,
+          "price": 3564.0,
+          "raw_price": 3564.5,
           "unit": "USD/oz",
           "color": "#ffd54f",
-          "change_1d": -1.2,
-          "change_1w": -1.6,
-          "change_ytd": -17.8,
+          "change_1d": -1.0,
+          "change_1w": -1.4,
+          "change_ytd": -17.7,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance GC=F",
@@ -9045,7 +9045,7 @@
             3651.5,
             3605.5,
             3602.10009765625,
-            3559.0
+            3564.5
           ],
           "labels": [
             "01/01",
@@ -9417,13 +9417,13 @@
         },
         {
           "name": "Copper",
-          "price": 5.43,
-          "raw_price": 5.428999900817871,
+          "price": 5.44,
+          "raw_price": 5.442500114440918,
           "unit": "USD/lb",
           "color": "#ff7043",
-          "change_1d": -0.9,
-          "change_1w": -0.4,
-          "change_ytd": -3.7,
+          "change_1d": -0.6,
+          "change_1w": -0.2,
+          "change_ytd": -3.5,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance HG=F",
@@ -9797,7 +9797,7 @@
             5.512499809265137,
             5.474999904632568,
             5.476500034332275,
-            5.428999900817871
+            5.442500114440918
           ],
           "labels": [
             "01/01",
@@ -11294,19 +11294,19 @@
       "commodities": [
         {
           "name": "CPO",
-          "price": 1072.0,
-          "raw_price": 1072.5,
+          "price": 1073.0,
+          "raw_price": 1072.75,
           "unit": "USD/T",
           "color": "#8d6e63",
           "change_1d": 0.0,
-          "change_1w": 0.2,
+          "change_1w": 0.3,
           "change_ytd": 8.9,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance CPO=F",
           "trend": "\u2192",
           "flat_days": 0,
-          "last_change": "2026-12-29",
+          "last_change": "2026-12-30",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -11674,7 +11674,7 @@
             1071.5,
             1071.5,
             1072.5,
-            1072.5
+            1072.75
           ],
           "labels": [
             "01/01",
