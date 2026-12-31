@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T09:01:15Z",
-  "updated_label": "31 Dec 2026 09:01 UTC",
+  "updated": "2026-12-31T13:01:15Z",
+  "updated_label": "31 Dec 2026 13:01 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 31 Dec 2026 \u00b7 2026 year to date",
@@ -1136,13 +1136,13 @@
         },
         {
           "name": "Brent",
-          "price": 88.61,
-          "raw_price": 88.61,
+          "price": 88.97,
+          "raw_price": 88.97,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 4.1,
-          "change_1w": -1.8,
-          "change_ytd": 45.9,
+          "change_1d": 4.5,
+          "change_1w": -1.4,
+          "change_ytd": 46.5,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1517,7 +1517,7 @@
             90.55,
             90.01,
             85.11,
-            88.61
+            88.97
           ],
           "labels": [
             "01/01",
@@ -1903,7 +1903,7 @@
           "trend": "\u2197",
           "flat_days": 0,
           "last_change": "2026-12-30",
-          "feed_age_days": 0,
+          "feed_age_days": 1,
           "stale": false,
           "stale_reason": null,
           "history": [
@@ -2271,7 +2271,7 @@
             4.36,
             4.4,
             4.47,
-            4.436
+            4.4501
           ],
           "labels": [
             "01/01",
@@ -2644,19 +2644,19 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1196.0,
-          "raw_price": 1195.8,
+          "price": 1207.0,
+          "raw_price": 1207.35,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": 0.0,
-          "change_1w": -3.1,
+          "change_1d": 1.0,
+          "change_1w": -2.2,
           "change_ytd": null,
           "ytd_from": "2026-11-20",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
           "flat_days": 0,
-          "last_change": "2026-12-30",
+          "last_change": "2026-12-31",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -3025,7 +3025,7 @@
             1234.2,
             1216.88,
             1195.8,
-            1195.8
+            1207.35
           ],
           "labels": [
             "01/01",
@@ -3405,7 +3405,7 @@
           "change_1d": -2.3,
           "change_1w": -0.8,
           "change_ytd": null,
-          "ytd_from": "2026-11-16",
+          "ytd_from": "2026-11-17",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2198",
@@ -3734,7 +3734,7 @@
             null,
             null,
             null,
-            1395.9,
+            null,
             1358.25,
             1358.25,
             1344.6,
@@ -4148,7 +4148,7 @@
             "30/12",
             "31/12"
           ],
-          "data_points": 46
+          "data_points": 45
         }
       ],
       "chart_groups": [
@@ -5300,7 +5300,7 @@
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2192",
-          "flat_days": 5,
+          "flat_days": 6,
           "last_change": "2026-12-25",
           "feed_age_days": 0,
           "stale": false,
@@ -6054,7 +6054,7 @@
           "freq": "monthly",
           "hist_source": "World Bank Pink Sheet (Updated on December 02, 2026)",
           "trend": "\u2192",
-          "flat_days": 12,
+          "flat_days": 13,
           "last_change": "2026-12-18",
           "feed_age_days": 0,
           "stale": true,
@@ -6804,7 +6804,7 @@
           "change_1d": 0.0,
           "change_1w": -0.2,
           "change_ytd": null,
-          "ytd_from": "2026-11-16",
+          "ytd_from": "2026-11-17",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2192",
@@ -7133,7 +7133,7 @@
             null,
             null,
             null,
-            569.5,
+            null,
             569.0,
             569.1,
             569.6,
@@ -7547,7 +7547,7 @@
             "30/12",
             "31/12"
           ],
-          "data_points": 46
+          "data_points": 45
         },
         {
           "name": "Ammonia ME",
@@ -7558,7 +7558,7 @@
           "change_1d": 0.0,
           "change_1w": -0.3,
           "change_ytd": null,
-          "ytd_from": "2026-11-16",
+          "ytd_from": "2026-11-17",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2192",
@@ -7887,7 +7887,7 @@
             null,
             null,
             null,
-            513.0,
+            null,
             513.6,
             513.6,
             514.3,
@@ -8301,7 +8301,7 @@
             "30/12",
             "31/12"
           ],
-          "data_points": 46
+          "data_points": 45
         }
       ],
       "chart_groups": [
@@ -8701,7 +8701,7 @@
           "trend": "\u2198",
           "flat_days": 0,
           "last_change": "2026-12-30",
-          "feed_age_days": 0,
+          "feed_age_days": 1,
           "stale": false,
           "stale_reason": null,
           "history": [
@@ -9069,7 +9069,7 @@
             3605.5,
             3602.10009765625,
             3538.89990234375,
-            3575.3
+            3564.0
           ],
           "labels": [
             "01/01",
@@ -9455,7 +9455,7 @@
           "trend": "\u2197",
           "flat_days": 0,
           "last_change": "2026-12-30",
-          "feed_age_days": 0,
+          "feed_age_days": 1,
           "stale": false,
           "stale_reason": null,
           "history": [
@@ -9823,7 +9823,7 @@
             5.474999904632568,
             5.476500034332275,
             5.501500129699707,
-            6.1245
+            5.9255
           ],
           "labels": [
             "01/01",
@@ -10209,7 +10209,7 @@
           "trend": "\u2197",
           "flat_days": 0,
           "last_change": "2026-12-30",
-          "feed_age_days": 0,
+          "feed_age_days": 1,
           "stale": false,
           "stale_reason": null,
           "history": [
@@ -10577,7 +10577,7 @@
             1.52,
             1.52,
             1.55,
-            1.713
+            1.6626
           ],
           "labels": [
             "01/01",
@@ -11337,7 +11337,7 @@
           "trend": "\u2192",
           "flat_days": 0,
           "last_change": "2026-12-30",
-          "feed_age_days": 0,
+          "feed_age_days": 1,
           "stale": false,
           "stale_reason": null,
           "history": [
