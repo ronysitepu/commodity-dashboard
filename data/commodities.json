@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T21:01:09Z",
-  "updated_label": "30 Dec 2026 21:01 UTC",
+  "updated": "2026-12-31T01:01:13Z",
+  "updated_label": "31 Dec 2026 01:01 UTC",
   "range": {
     "label": "YTD 2026",
     "note": "01 Jan 2026 \u2192 31 Dec 2026 \u00b7 2026 year to date",
@@ -382,19 +382,19 @@
       "commodities": [
         {
           "name": "Coal",
-          "price": 158.2,
-          "raw_price": 158.2,
+          "price": 158.6,
+          "raw_price": 158.6,
           "unit": "USD/T",
           "color": "#ff6b6b",
-          "change_1d": 0.0,
-          "change_1w": 0.7,
-          "change_ytd": 44.1,
+          "change_1d": 0.3,
+          "change_1w": 1.0,
+          "change_ytd": 44.4,
           "ytd_from": "2026-01-31",
           "freq": "monthly",
           "hist_source": "World Bank Pink Sheet (Updated on December 02, 2026)",
           "trend": "\u2192",
           "flat_days": 0,
-          "last_change": "2026-12-30",
+          "last_change": "2026-12-31",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -763,7 +763,7 @@
             157.25,
             158.35,
             158.2,
-            158.2
+            158.6
           ],
           "labels": [
             "01/01",
@@ -1136,13 +1136,13 @@
         },
         {
           "name": "Brent",
-          "price": 85.05,
-          "raw_price": 85.05,
+          "price": 85.66,
+          "raw_price": 85.66,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": -0.1,
-          "change_1w": -5.8,
-          "change_ytd": 40.0,
+          "change_1d": 0.6,
+          "change_1w": -5.1,
+          "change_ytd": 41.0,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance BZ=F",
@@ -1517,7 +1517,7 @@
             90.55,
             90.01,
             85.11,
-            85.05
+            85.66
           ],
           "labels": [
             "01/01",
@@ -2271,7 +2271,7 @@
             4.36,
             4.4,
             4.47,
-            4.4703
+            4.4816
           ],
           "labels": [
             "01/01",
@@ -4535,19 +4535,19 @@
       "commodities": [
         {
           "name": "LNG JKM",
-          "price": 20.46,
-          "raw_price": 20.46,
+          "price": 20.3,
+          "raw_price": 20.3,
           "unit": "USD/MMBTU",
           "color": "#ffa726",
-          "change_1d": 0.0,
-          "change_1w": -4.1,
-          "change_ytd": 110.9,
+          "change_1d": -0.8,
+          "change_1w": -4.8,
+          "change_ytd": 109.3,
           "ytd_from": "2026-01-02",
           "freq": "daily",
           "hist_source": "yfinance JKM=F",
           "trend": "\u2198",
           "flat_days": 0,
-          "last_change": "2026-12-30",
+          "last_change": "2026-12-31",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
@@ -4916,7 +4916,7 @@
             20.74,
             20.67,
             20.46,
-            20.46
+            20.3
           ],
           "labels": [
             "01/01",
