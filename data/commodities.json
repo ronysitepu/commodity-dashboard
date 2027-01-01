@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T17:01:13Z",
-  "updated_label": "01 Jan 2027 17:01 UTC",
+  "updated": "2027-01-01T21:01:12Z",
+  "updated_label": "01 Jan 2027 21:01 UTC",
   "range": {
     "label": "YTD 2027",
     "note": "01 Jan 2027 \u2192 02 Jan 2027 \u00b7 2027 year to date",
@@ -75,25 +75,25 @@
         },
         {
           "name": "Polyethylene",
-          "price": 1207.0,
-          "raw_price": 1207.35,
+          "price": 1196.0,
+          "raw_price": 1195.8,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": 0.0,
-          "change_1w": -1.9,
-          "change_ytd": 0.0,
+          "change_1d": -1.0,
+          "change_1w": -2.8,
+          "change_ytd": -1.0,
           "ytd_from": "2027-01-01",
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2014",
-          "flat_days": 1,
-          "last_change": "2026-12-31",
+          "flat_days": 0,
+          "last_change": "2027-01-02",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
           "history": [
             1207.35,
-            1207.35
+            1195.8
           ],
           "labels": [
             "01/01",
