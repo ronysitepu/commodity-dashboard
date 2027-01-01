@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T05:01:20Z",
-  "updated_label": "01 Jan 2027 05:01 UTC",
+  "updated": "2027-01-01T09:01:17Z",
+  "updated_label": "01 Jan 2027 09:01 UTC",
   "range": {
     "label": "YTD 2027",
     "note": "01 Jan 2027 \u2192 01 Jan 2027 \u00b7 2027 year to date",
@@ -44,12 +44,12 @@
         },
         {
           "name": "Brent",
-          "price": 90.26,
-          "raw_price": 90.26,
+          "price": 90.33,
+          "raw_price": 90.33,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 1.4,
-          "change_1w": -0.6,
+          "change_1d": 1.5,
+          "change_1w": -0.5,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
           "freq": "daily",
@@ -61,7 +61,7 @@
           "stale": false,
           "stale_reason": null,
           "history": [
-            90.26
+            90.33
           ],
           "labels": [
             "01/01"
@@ -141,24 +141,24 @@
       "commodities": [
         {
           "name": "LNG JKM",
-          "price": 20.3,
-          "raw_price": 20.3,
+          "price": 20.59,
+          "raw_price": 20.59,
           "unit": "USD/MMBTU",
           "color": "#ffa726",
-          "change_1d": 0.0,
-          "change_1w": -2.1,
+          "change_1d": 1.4,
+          "change_1w": -0.7,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
           "freq": "daily",
           "hist_source": "yfinance JKM=F",
           "trend": "\u2014",
           "flat_days": 0,
-          "last_change": "2026-12-31",
+          "last_change": "2027-01-01",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
           "history": [
-            20.3
+            20.59
           ],
           "labels": [
             "01/01"
