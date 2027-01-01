@@ -1,19 +1,20 @@
 {
-  "updated": "2027-01-01T13:01:15Z",
-  "updated_label": "01 Jan 2027 13:01 UTC",
+  "updated": "2027-01-01T17:01:13Z",
+  "updated_label": "01 Jan 2027 17:01 UTC",
   "range": {
     "label": "YTD 2027",
-    "note": "01 Jan 2027 \u2192 01 Jan 2027 \u00b7 2027 year to date",
+    "note": "01 Jan 2027 \u2192 02 Jan 2027 \u00b7 2027 year to date",
     "start": "2027-01-01",
-    "end": "2027-01-01",
-    "days": 1
+    "end": "2027-01-02",
+    "days": 2
   },
   "sectors": [
     {
       "name": "Energy",
       "icon": "\u26a1",
       "axis": [
-        "01/01"
+        "01/01",
+        "02/01"
       ],
       "commodities": [
         {
@@ -22,7 +23,7 @@
           "raw_price": 158.85,
           "unit": "USD/T",
           "color": "#ff6b6b",
-          "change_1d": 0.2,
+          "change_1d": 0.0,
           "change_1w": 1.0,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
@@ -35,12 +36,14 @@
           "stale": false,
           "stale_reason": null,
           "history": [
+            158.85,
             158.85
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "Brent",
@@ -48,7 +51,7 @@
           "raw_price": 90.33,
           "unit": "USD/Bbl",
           "color": "#ef5350",
-          "change_1d": 1.5,
+          "change_1d": 0.0,
           "change_1w": -0.5,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
@@ -61,12 +64,14 @@
           "stale": false,
           "stale_reason": null,
           "history": [
+            90.33,
             90.33
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "Polyethylene",
@@ -81,18 +86,20 @@
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2014",
-          "flat_days": 0,
+          "flat_days": 1,
           "last_change": "2026-12-31",
           "feed_age_days": 0,
           "stale": false,
           "stale_reason": null,
           "history": [
+            1207.35,
             1207.35
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "PP",
@@ -100,8 +107,8 @@
           "raw_price": 1265.4,
           "unit": "USD/T",
           "color": "#ba68c8",
-          "change_1d": 0.6,
-          "change_1w": -1.5,
+          "change_1d": 0.0,
+          "change_1w": -2.1,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
           "freq": "daily",
@@ -113,12 +120,14 @@
           "stale": false,
           "stale_reason": null,
           "history": [
+            1265.4,
             1265.4
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         }
       ],
       "chart_groups": [
@@ -136,7 +145,8 @@
       "name": "Fertilizer & Feedstock",
       "icon": "\ud83e\uddea",
       "axis": [
-        "01/01"
+        "01/01",
+        "02/01"
       ],
       "commodities": [
         {
@@ -145,7 +155,7 @@
           "raw_price": 20.59,
           "unit": "USD/MMBTU",
           "color": "#ffa726",
-          "change_1d": 1.4,
+          "change_1d": 0.0,
           "change_1w": -0.7,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
@@ -158,12 +168,14 @@
           "stale": false,
           "stale_reason": null,
           "history": [
+            20.59,
             20.59
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "Urea",
@@ -184,12 +196,14 @@
           "stale": true,
           "stale_reason": "flat",
           "history": [
+            382.5,
             382.5
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "DAP",
@@ -210,12 +224,14 @@
           "stale": true,
           "stale_reason": "flat",
           "history": [
+            752.5,
             752.5
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "Ammonia FE",
@@ -223,7 +239,7 @@
           "raw_price": 589.6,
           "unit": "USD/T",
           "color": "#ab47bc",
-          "change_1d": 0.1,
+          "change_1d": 0.0,
           "change_1w": -0.0,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
@@ -236,12 +252,14 @@
           "stale": false,
           "stale_reason": null,
           "history": [
+            589.6,
             589.6
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         },
         {
           "name": "Ammonia ME",
@@ -249,7 +267,7 @@
           "raw_price": 546.7,
           "unit": "USD/T",
           "color": "#7e57c2",
-          "change_1d": 0.1,
+          "change_1d": 0.0,
           "change_1w": -0.0,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
@@ -262,12 +280,14 @@
           "stale": false,
           "stale_reason": null,
           "history": [
+            546.7,
             546.7
           ],
           "labels": [
-            "01/01"
+            "01/01",
+            "02/01"
           ],
-          "data_points": 1
+          "data_points": 2
         }
       ],
       "chart_groups": [
