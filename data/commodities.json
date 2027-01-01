@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T09:01:17Z",
-  "updated_label": "01 Jan 2027 09:01 UTC",
+  "updated": "2027-01-01T13:01:15Z",
+  "updated_label": "01 Jan 2027 13:01 UTC",
   "range": {
     "label": "YTD 2027",
     "note": "01 Jan 2027 \u2192 01 Jan 2027 \u00b7 2027 year to date",
@@ -178,11 +178,11 @@
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2014",
-          "flat_days": 6,
+          "flat_days": 7,
           "last_change": "2026-12-25",
           "feed_age_days": 0,
-          "stale": false,
-          "stale_reason": null,
+          "stale": true,
+          "stale_reason": "flat",
           "history": [
             382.5
           ],
@@ -204,7 +204,7 @@
           "freq": "daily",
           "hist_source": "tradingeconomics/yfinance (monitor cache)",
           "trend": "\u2014",
-          "flat_days": 13,
+          "flat_days": 14,
           "last_change": "2026-12-18",
           "feed_age_days": 0,
           "stale": true,
@@ -284,7 +284,8 @@
   ],
   "total_commodities": 9,
   "stale_series": [
+    "Urea",
     "DAP"
   ],
-  "stale_count": 1
+  "stale_count": 2
 }
