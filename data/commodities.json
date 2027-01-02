@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-02T13:01:17Z",
-  "updated_label": "02 Jan 2027 13:01 UTC",
+  "updated": "2027-01-02T17:01:15Z",
+  "updated_label": "02 Jan 2027 17:01 UTC",
   "range": {
     "label": "YTD 2027",
-    "note": "01 Jan 2027 \u2192 02 Jan 2027 \u00b7 2027 year to date",
+    "note": "01 Jan 2027 \u2192 03 Jan 2027 \u00b7 2027 year to date",
     "start": "2027-01-01",
-    "end": "2027-01-02",
-    "days": 2
+    "end": "2027-01-03",
+    "days": 3
   },
   "sectors": [
     {
@@ -14,7 +14,8 @@
       "icon": "\u26a1",
       "axis": [
         "01/01",
-        "02/01"
+        "02/01",
+        "03/01"
       ],
       "commodities": [
         {
@@ -37,13 +38,15 @@
           "stale_reason": null,
           "history": [
             158.85,
+            158.85,
             158.85
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "Brent",
@@ -65,13 +68,15 @@
           "stale_reason": null,
           "history": [
             90.33,
+            90.33,
             90.33
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "Polyethylene",
@@ -79,8 +84,8 @@
           "raw_price": 1195.8,
           "unit": "USD/T",
           "color": "#4fc3f7",
-          "change_1d": -1.0,
-          "change_1w": -2.8,
+          "change_1d": 0.0,
+          "change_1w": -2.5,
           "change_ytd": -1.0,
           "ytd_from": "2027-01-01",
           "freq": "daily",
@@ -93,13 +98,15 @@
           "stale_reason": null,
           "history": [
             1207.35,
+            1195.8,
             1195.8
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "PP",
@@ -108,7 +115,7 @@
           "unit": "USD/T",
           "color": "#ba68c8",
           "change_1d": 0.0,
-          "change_1w": -2.1,
+          "change_1w": -1.5,
           "change_ytd": 0.0,
           "ytd_from": "2027-01-01",
           "freq": "daily",
@@ -121,13 +128,15 @@
           "stale_reason": null,
           "history": [
             1265.4,
+            1265.4,
             1265.4
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         }
       ],
       "chart_groups": [
@@ -146,7 +155,8 @@
       "icon": "\ud83e\uddea",
       "axis": [
         "01/01",
-        "02/01"
+        "02/01",
+        "03/01"
       ],
       "commodities": [
         {
@@ -169,13 +179,15 @@
           "stale_reason": null,
           "history": [
             20.59,
+            20.59,
             20.59
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "Urea",
@@ -197,13 +209,15 @@
           "stale_reason": "flat",
           "history": [
             382.5,
+            382.5,
             382.5
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "DAP",
@@ -225,13 +239,15 @@
           "stale_reason": "flat",
           "history": [
             752.5,
+            752.5,
             752.5
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "Ammonia FE",
@@ -253,13 +269,15 @@
           "stale_reason": null,
           "history": [
             589.6,
+            589.6,
             589.6
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         },
         {
           "name": "Ammonia ME",
@@ -281,13 +299,15 @@
           "stale_reason": null,
           "history": [
             546.7,
+            546.7,
             546.7
           ],
           "labels": [
             "01/01",
-            "02/01"
+            "02/01",
+            "03/01"
           ],
-          "data_points": 2
+          "data_points": 3
         }
       ],
       "chart_groups": [
